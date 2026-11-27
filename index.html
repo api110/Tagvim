@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10182b"><meta name="description" content="گاه‌نور؛ تقویم شمسی، مناسبت‌ها، صلوات‌شمار و رکعت‌شمار آفلاین">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<title>گاه‌نور | GAHNOOR</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b1222;--panel:rgba(25,39,64,.78);--panel2:#172641;--text:#f4f1e8;--muted:#a9b4c9;--gold:#e8c879;--gold2:#a77b36;--line:rgba(232,200,121,.18);--shadow:0 20px 55px #02071380;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#25385c 0,transparent 35%),radial-gradient(ellipse at 95% 35%,#252044 0,transparent 32%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:url("assets/stars.svg");background-size:420px;z-index:-1}
+button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit;border:0}.hidden{display:none!important}
+#entry{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:22px;background:linear-gradient(145deg,#090f1e,#182743 60%,#090f1e);overflow:auto}
+.entry-card{width:min(560px,100%);text-align:center;padding:30px 24px;border:1px solid var(--line);border-radius:32px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:var(--shadow);backdrop-filter:blur(18px)}
+.brand-mark{width:104px;height:104px;margin:0 auto 12px;filter:drop-shadow(0 0 24px #e8c87966);animation:float 4s ease-in-out infinite}
+h1{font-size:clamp(32px,8vw,48px);margin:4px 0;color:var(--gold);letter-spacing:1px}.latin{font-size:12px;letter-spacing:5px;color:#c5b27f}
+.entry-copy{line-height:2.15;color:#e3e5ec;font-size:14px;margin:22px 0}.prayer{padding:16px;border-radius:18px;background:#e8c87912;border:1px solid var(--line);font-size:18px;line-height:2;color:#ffe6a6}
+.timer{height:5px;border-radius:9px;background:#ffffff18;margin:18px 0 8px;overflow:hidden}.timer>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a77b36,#ffe6a6);border-radius:9px}
+.primary{background:linear-gradient(120deg,#f0d895,#b88943);color:#1a1a1a;font-weight:800;border-radius:16px;padding:13px 22px;box-shadow:0 8px 24px #d9b86b30;transition:.25s}.primary:disabled{opacity:.45;cursor:not-allowed}.primary:not(:disabled):active{transform:scale(.97)}
+.app{max-width:1120px;margin:auto;padding:18px 18px 112px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 22px}.brand{display:flex;align-items:center;gap:10px}.brand img{width:46px;height:46px}.brand strong{font-size:22px;color:var(--gold)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+.icon-btn{width:44px;height:44px;border-radius:15px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font-size:20px;transition:.25s}.icon-btn:active{transform:rotate(-12deg) scale(.94)}
+.hero{position:relative;overflow:hidden;padding:24px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(120deg,#263b5eaa,#17233be8);box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:center}
+.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #e8c87922;border-radius:50%;left:-70px;top:-105px;box-shadow:0 0 0 24px #e8c87908,0 0 0 48px #e8c87906}
+.eyebrow{color:var(--gold);font-size:12px}.today{font-size:clamp(25px,5vw,38px);font-weight:800;margin:8px 0}.date-meta{color:var(--muted);font-size:13px;line-height:2}.clock{font-size:28px;color:var(--gold);font-variant-numeric:tabular-nums}
+.moon-art{width:150px;max-width:100%;justify-self:center;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 0 25px #e8c87966)}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:26px 2px 13px}.section-head h2{font-size:18px;margin:0}.section-head span{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.tile,.panel{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(16px);border-radius:22px;box-shadow:var(--shadow)}
+.tile{padding:17px;min-height:118px;text-align:right;transition:.28s;position:relative;overflow:hidden}.tile:hover{transform:translateY(-4px);border-color:#e8c87970}.tile .ico{font-size:27px;display:inline-block;animation:iconfloat 3s ease-in-out infinite}.tile strong{display:block;margin-top:9px}.tile small{color:var(--muted);font-size:11px}
+.panel{padding:20px;margin-top:16px}.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:15px}.month-title{text-align:center;font-weight:800;color:var(--gold);font-size:18px}
+.month-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;perspective:900px}.weekday{text-align:center;color:var(--muted);font-size:11px;padding:7px 0}.day{min-height:48px;border-radius:13px;background:#ffffff08;border:1px solid #ffffff0a;display:grid;place-items:center;position:relative;transition:.2s;cursor:pointer;font-size:13px}.day:hover{background:#e8c87920}.day.today{border-color:var(--gold);background:#e8c87920;color:#ffe4a1;font-weight:800}.day.selected{background:linear-gradient(145deg,#e8c879,#a77b36);color:#171717;font-weight:800}.day .dot{position:absolute;bottom:5px;width:4px;height:4px;border-radius:50%;background:#f0b7a3}.month-grid.turn{animation:pageTurn .45s ease}
+@keyframes pageTurn{0%{transform:rotateY(0);opacity:1}45%{transform:rotateY(-22deg);opacity:.45}100%{transform:rotateY(0);opacity:1}}
+.content-page{display:none;animation:appear .35s ease}.content-page.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.nav{position:fixed;z-index:20;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(680px,calc(100% - 22px));display:flex;justify-content:space-around;gap:4px;padding:9px;border:1px solid #e8c87935;border-radius:23px;background:#111c30eF;box-shadow:0 14px 45px #0009;backdrop-filter:blur(22px)}
+.nav button{flex:1;background:transparent;color:#9caac0;padding:8px 2px;border-radius:15px;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;transition:.25s}.nav button b{font-size:21px;font-weight:400;line-height:1.2}.nav button.active{color:var(--gold);background:#e8c87916}.nav button.active b{animation:iconfloat 1.5s infinite}
+@keyframes iconfloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(4deg)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}} 
+.big-number{font-size:54px;font-weight:800;color:var(--gold);text-align:center;font-variant-numeric:tabular-nums}.subtle{text-align:center;color:var(--muted);font-size:12px}
+.tasbih-wrap{display:grid;place-items:center;padding:22px}.bead-ring{width:min(270px,70vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 25%,#496c62,#122e2a 55%,#071a18);box-shadow:inset 0 8px 22px #ffffff20,inset 0 -18px 35px #000a,0 20px 50px #0008;border:5px solid #c79b50;display:grid;place-items:center;cursor:pointer;transition:transform .12s}
+.bead-ring:before{content:"";position:absolute;inset:13px;border-radius:50%;border:2px dashed #f0d58c88;box-shadow:0 0 20px #e8c87930}
+.bead-ring:active{transform:scale(.96)}.bead-core{width:66%;height:66%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#263e3a,#081a19 72%);box-shadow:inset 0 5px 15px #ffffff16,0 0 30px #0008;display:grid;place-items:center;text-align:center}
+.bead-core strong{font-size:40px;color:#f4d58d}.bead-core small{color:#b9c9b7}
+.tasbih-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.soft-btn{padding:11px 16px;border-radius:14px;background:#ffffff10;border:1px solid var(--line);color:var(--text)}
+.progress{height:8px;border-radius:8px;background:#ffffff15;overflow:hidden;margin:16px 0}.progress i{height:100%;display:block;background:linear-gradient(90deg,#a77b36,#ffe5a0);width:0;transition:.25s}
+.rakah-display{display:flex;justify-content:center;gap:10px;margin:24px 0}.rakah-dot{width:48px;height:48px;border-radius:16px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);background:#ffffff08}.rakah-dot.done{background:linear-gradient(145deg,#e8c879,#a77b36);color:#161616}
+.field{width:100%;background:#ffffff0b;color:var(--text);border:1px solid var(--line);border-radius:13px;padding:12px;outline:none}.field:focus{border-color:var(--gold)}
+.note{padding:13px;border-radius:15px;background:#ffffff09;border:1px solid #ffffff12;margin:9px 0;display:flex;justify-content:space-between;gap:10px}
+.theme-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.theme-choice{padding:14px;border-radius:16px;border:1px solid var(--line);background:#ffffff09;text-align:right}.theme-choice.active{outline:2px solid var(--gold)}
+.toast{position:fixed;z-index:80;bottom:100px;left:50%;transform:translateX(-50%);padding:12px 18px;border-radius:14px;background:#253654;color:white;box-shadow:var(--shadow);font-size:13px;white-space:nowrap;animation:appear .2s}
+footer{text-align:center;color:#72809a;font-size:11px;margin:28px 0 0}
+@media(max-width:650px){.app{padding:12px 12px 110px}.hero{grid-template-columns:1fr .55fr;padding:18px}.moon-art{width:105px}.grid{grid-template-columns:repeat(2,1fr)}.day{min-height:43px;font-size:12px}.panel{padding:14px}.entry-card{padding:25px 18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="entry">
+ <div class="entry-card">
+  <img class="brand-mark" src="assets/mark.svg" alt="نشان گاه‌نور">
+  <h1>گاه‌نور</h1><div class="latin">G A H N O O R</div>
+  <p class="entry-copy">این برنامه با عشق و ارادت، به نیابت شادی حضرت فاطمه زهرا (سلام‌الله‌علیها) و طفل شهید ایشان ساخته شده است. امید است لحظه‌های حضور در گاه‌نور، بهانه‌ای برای یادآوری خوبی‌ها، آرامش دل و پیوند بیشتر با خداوند و اهل‌بیت (علیهم‌السلام) باشد. پیش از ورود، صلواتی کامل به این نیت و برای تعجیل در فرج حضرت ولی‌عصر (عج) هدیه کنید.</p>
+  <div class="prayer">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَعَجِّلْ فَرَجَهُمْ</div>
+  <div class="timer"><i id="timerBar"></i></div><div id="timerText" class="subtle">۶ ثانیه برای همراهی با صلوات</div>
+  <button id="enterBtn" class="primary" style="width:100%;margin-top:17px" disabled>تأیید و ورود به گاه‌نور</button>
+  <div class="subtle" style="margin-top:12px">برای احترام به نیت این بخش، زمان‌سنج صرفاً همراهی شش‌ثانیه‌ای است.</div>
+ </div>
+</div>
+<div class="app hidden" id="app">
+ <header class="topbar"><div class="brand"><img src="assets/mark.svg" alt=""><div><strong>گاه‌نور</strong><small>GAHNOOR · همراه روزهای تو</small></div></div><button class="icon-btn" id="quickTheme" aria-label="تغییر پوسته">◐</button></header>
+ <main>
+  <section class="content-page active" id="home">
+   <div class="hero"><div><div class="eyebrow">✦ روزی تازه برای روشنایی</div><div class="today" id="homeDate">امروز</div><div class="date-meta" id="dateMeta"></div><div class="clock" id="clock">۰۰:۰۰:۰۰</div></div><img class="moon-art" src="assets/moon.svg" alt="ماه و ستاره"></div>
+   <div class="section-head"><h2>دسترسی سریع</h2><span>جهان گاه‌نور</span></div>
+   <div class="grid">
+    <button class="tile" data-go="calendar"><span class="ico">🗓️</span><strong>تقویم زنده</strong><small>شمسی، قمری و میلادی</small></button>
+    <button class="tile" data-go="tasbih"><span class="ico">📿</span><strong>صلوات‌شمار</strong><small>شمارش و هدف روزانه</small></button>
+    <button class="tile" data-go="rakah"><span class="ico">🕌</span><strong>رکعت‌شمار</strong><small>ثبت رکعت‌های نماز</small></button>
+    <button class="tile" data-go="events"><span class="ico">🌙</span><strong>مناسبت‌ها</strong><small>روزهای ویژه</small></button>
+    <button class="tile" data-go="notes"><span class="ico">📝</span><strong>یادداشت‌ها</strong><small>ثبت رویدادهای شخصی</small></button>
+    <button class="tile" data-go="themes"><span class="ico">🎨</span><strong>پوسته‌ها</strong><small>تغییر حال‌وهوای برنامه</small></button>
+   </div>
+   <div class="panel"><div class="section-head" style="margin-top:0"><h2>✨ یادآور امروز</h2><span>روزنگار</span></div><p style="line-height:2;margin:0">هر روز می‌تواند آغاز نوری تازه باشد؛ با مهربانی، امید و یاد خدا، لحظه‌ها را زیباتر کنیم.</p></div>
+  </section>
+  <section class="content-page" id="calendar">
+   <div class="section-head"><h2>تقویم گاه‌نور</h2><span>برای تغییر ماه ورق بزنید</span></div>
+   <div class="panel" id="calendarPanel">
+    <div class="calendar-toolbar"><button class="icon-btn" id="prevMonth">‹</button><div><div class="month-title" id="monthTitle"></div><div class="subtle" id="monthSub"></div></div><button class="icon-btn" id="nextMonth">›</button></div>
+    <div class="month-grid" id="monthGrid"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:15px"><span class="subtle" id="selectedDate">روزی را انتخاب کنید</span><button class="soft-btn" id="todayBtn">امروز</button></div>
+   </div>
+   <div class="panel"><b>یادآوری</b><p class="subtle" style="text-align:right;line-height:2">تاریخ شمسی از تقویم بومی دستگاه خوانده می‌شود. تاریخ قمریِ محاسباتی ممکن است با رؤیت هلال و تقویم رسمی یک روز اختلاف داشته باشد.</p></div>
+  </section>
+  <section class="content-page" id="tasbih">
+   <div class="section-head"><h2>صلوات‌شمار سه‌بعدی</h2><span>هر لمس = یک صلوات</span></div>
+   <div class="panel">
+    <div class="subtle">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَعَجِّلْ فَرَجَهُمْ</div>
+    <div class="tasbih-wrap"><button class="bead-ring" id="beadBtn" aria-label="افزودن یک صلوات"><span class="bead-core"><span><strong id="tasCount">۰</strong><br><small>صلوات</small></span></span></button></div>
+    <div class="big-number" id="tasTotal">۰</div><div class="subtle">مجموع صلوات‌های ثبت‌شده</div>
+    <div class="progress"><i id="tasProgress"></i></div><div class="subtle" id="goalLabel">هدف روزانه: ۱۰۰ صلوات</div>
+    <div class="tasbih-actions" style="margin-top:18px"><button class="soft-btn" id="undoTas">↶ بازگشت</button><button class="soft-btn" id="goalBtn">🎯 تغییر هدف</button><button class="soft-btn" id="resetTas">بازنشانی شمارنده</button></div>
+  </div>
+  </section>
+  <section class="content-page" id="rakah">
+   <div class="section-head"><h2>رکعت‌شمار نماز</h2><span>ثبت دستی رکعت‌ها</span></div>
+   <div class="panel">
+    <label class="subtle" for="prayerSelect">انتخاب نماز</label><select class="field" id="prayerSelect"><option>صبح</option><option>ظهر</option><option>عصر</option><option>مغرب</option><option>عشا</option><option>نماز مستحبی</option></select>
+    <div class="big-number" id="rakahNumber">۰ / ۲</div><div class="subtle" id="rakahHint">رکعت‌های نماز انتخابی</div>
+    <div class="rakah-display" id="rakahDots"></div>
+    <div class="tasbih-actions"><button class="primary" id="nextRakah">ثبت رکعت بعدی +</button><button class="soft-btn" id="undoRakah">بازگشت</button><button class="soft-btn" id="resetRakah">شروع مجدد</button></div>
+    <p class="subtle" style="line-height:2;margin-top:18px">این ابزار فقط شمارنده کمکی است و جایگزین احکام یا تشخیص انجام صحیح نماز نیست.</p>
+   </div>
+  </section>
+  <section class="content-page" id="events">
+   <div class="section-head"><h2>مناسبت‌ها</h2><span>نمونه‌های قابل تکمیل</span></div>
+   <div class="panel"><div class="note"><span>🌱 نوروز</span><small>۱ فروردین</small></div><div class="note"><span>🌙 آغاز ماه رمضان</span><small>تاریخ قمری متغیر</small></div><div class="note"><span>🕯️ تاسوعا و عاشورا</span><small>۹ و ۱۰ محرم</small></div><div class="note"><span>🍉 شب یلدا</span><small>۳۰ آذر</small></div><p class="subtle" style="line-height:2">فهرست کامل و دقیق مناسبت‌های رسمی و قمری در نسخه‌های بعدی تکمیل و از منبع معتبر به‌روزرسانی خواهد شد.</p></div>
+  </section>
+  <section class="content-page" id="notes">
+   <div class="section-head"><h2>یادداشت‌های من</h2><span>ذخیره روی همین دستگاه</span></div>
+   <div class="panel"><input id="noteTitle" class="field" placeholder="عنوان یادداشت"><textarea id="noteBody" class="field" rows="3" style="margin-top:10px" placeholder="متن یادداشت..."></textarea><button class="primary" id="addNote" style="margin-top:10px;width:100%">ذخیره یادداشت</button><div id="notesList" style="margin-top:14px"></div></div>
+  </section>
+  <section class="content-page" id="themes">
+   <div class="section-head"><h2>پوسته‌های گاه‌نور</h2><span>انتخاب حال‌وهوای دلخواه</span></div>
+   <div class="panel"><div class="theme-list" id="themeList"></div></div>
+  </section>
+  <section class="content-page" id="settings">
+   <div class="section-head"><h2>تنظیمات</h2><span>شخصی‌سازی</span></div>
+   <div class="panel"><button class="soft-btn" id="exportData" style="width:100%;margin-bottom:10px">⬇️ خروجی پشتیبان اطلاعات (JSON)</button><button class="soft-btn" id="installBtn" style="width:100%;margin-bottom:10px">📲 راهنمای نصب برنامه</button><button class="soft-btn" id="aboutBtn" style="width:100%">درباره گاه‌نور</button><p class="subtle" style="line-height:2">گاه‌نور؛ هر روز، فرصتی برای روشنایی.<br>نسخه اولیه — امکانات و مناسبت‌ها در نسخه‌های بعدی تکمیل می‌شود.</p></div>
+  </section>
+ </main>
+ <footer>گاه‌نور | GAHNOOR · همراه روزهای تو</footer>
+</div>
+<nav class="nav hidden" id="nav">
+ <button class="active" data-page="home"><b>⌂</b>خانه</button><button data-page="calendar"><b>▦</b>تقویم</button><button data-page="tasbih"><b>📿</b>صلوات</button><button data-page="rakah"><b>☾</b>رکعت‌شمار</button><button data-page="more"><b>⋯</b>بیشتر</button>
+</nav>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id), fa=n=>Number(n).toLocaleString('fa-IR');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('gahnoor_'+k))??d}catch{return d}},set(k,v){localStorage.setItem('gahnoor_'+k,JSON.stringify(v))}};
+let entryDone=false, tas=store.get('tas',0), total=store.get('total',0), goal=store.get('goal',100), notes=store.get('notes',[]), theme=store.get('theme','classic'), monthOffset=0, selected=null, rakah=0;
+const themes={classic:['گاه‌نور کلاسیک','#0b1222','#e8c879'],muharram:['محرم و صفر','#160d13','#d85b58'],spring:['بهار','#0d211e','#8dd6a5'],summer:['تابستان','#0b2030','#65cbe0'],autumn:['پاییز','#24170f','#e6a45d'],winter:['زمستان','#111c2b','#c5e5ff'],ramadan:['رمضان','#0b211d','#e7c56f'],yalda:['شب یلدا','#260f1b','#ed8294'],sky:['آسمانی','#101c35','#86d5e8']};
+function applyTheme(t){theme=t;store.set('theme',t);let v=themes[t]||themes.classic;document.documentElement.style.setProperty('--bg',v[1]);document.documentElement.style.setProperty('--gold',v[2]);document.querySelectorAll('.theme-choice').forEach(x=>x.classList.toggle('active',x.dataset.theme===t));}
+function toast(s){let el=document.createElement('div');el.className='toast';el.textContent=s;document.body.append(el);setTimeout(()=>el.remove(),2200)}
+function enter(){if(entryDone)return;entryDone=true;$('entry').classList.add('hidden');$('app').classList.remove('hidden');$('nav').classList.remove('hidden');applyTheme(theme);renderCalendar();renderTas();renderRakah();renderNotes();renderThemes();updateDates();setInterval(updateDates,1000)}
+let remaining=6,start=Date.now();let tick=setInterval(()=>{let elapsed=(Date.now()-start)/1000;let p=Math.min(1,elapsed/6);$('timerBar').style.width=(p*100)+'%';remaining=Math.max(0,Math.ceil(6-elapsed));$('timerText').textContent=remaining?fa(remaining)+' ثانیه باقی مانده':'اکنون می‌توانید وارد شوید';if(!remaining){clearInterval(tick);$('enterBtn').disabled=false}},100);
+$('enterBtn').addEventListener('click',enter);
+function updateDates(){let now=new Date();$('clock').textContent=now.toLocaleTimeString('fa-IR');let fmt=(cal,opts={})=>new Intl.DateTimeFormat('fa-IR-u-ca-'+cal,opts).format(now);$('homeDate').textContent=fmt('persian',{day:'numeric',month:'long',year:'numeric'});$('dateMeta').textContent='قمری: '+fmt('islamic-umalqura',{day:'numeric',month:'long',year:'numeric'})+'  ·  میلادی: '+new Intl.DateTimeFormat('fa-IR',{day:'numeric',month:'long',year:'numeric'}).format(now)}
+const week=['ش','ی','د','س','چ','پ','ج'];
+function persianParts(d){let parts=new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{year:'numeric',month:'numeric',day:'numeric'}).formatToParts(d);let o={};parts.forEach(p=>o[p.type]=p.value);return {y:+o.year,m:+o.month,d:+o.day}}
+function gregFromPersian(y,m,d){let guess=new Date(Date.UTC(y+621,2,20));for(let i=-3;i<5;i++){let q=new Date(guess);q.setUTCDate(q.getUTCDate()+i);let p=persianParts(q);if(p.y===y&&p.m===m&&p.d===d)return q}return guess}
+function renderCalendar(){let now=new Date(),p=persianParts(now),y=p.y,m=p.m+monthOffset;while(m<1){m+=12;y--}while(m>12){m-=12;y++}let first=gregFromPersian(y,m,1),js=first.getUTCDay(),offset=(js+1)%7;let next=gregFromPersian(y,m===12?1:m+1,m===12?y+1:y,1);let days=Math.round((next-first)/86400000);let title=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{month:'long'}).format(first);$('monthTitle').textContent=title+' '+fa(y);$('monthSub').textContent='تقویم خورشیدی';let grid=$('monthGrid');grid.classList.remove('turn');void grid.offsetWidth;grid.classList.add('turn');grid.innerHTML='';week.forEach(w=>{let e=document.createElement('div');e.className='weekday';e.textContent=w;grid.append(e)});for(let i=0;i<offset;i++){let e=document.createElement('div');grid.append(e)}for(let d=1;d<=days;d++){let e=document.createElement('button');e.className='day';e.textContent=fa(d);if(y===p.y&&m===p.m&&d===p.d)e.classList.add('today');if(selected&&selected.y===y&&selected.m===m&&selected.d===d)e.classList.add('selected');e.addEventListener('click',()=>{selected={y,m,d};$('selectedDate').textContent=fa(d)+' '+title+' '+fa(y);renderCalendar()});grid.append(e)}if(!selected)$('selectedDate').textContent='امروز: '+fa(p.d)+' '+title+' '+fa(y)}
+$('prevMonth').onclick=()=>{monthOffset--;renderCalendar()};$('nextMonth').onclick=()=>{monthOffset++;renderCalendar()};$('todayBtn').onclick=()=>{monthOffset=0;selected=null;renderCalendar()};
+function renderTas(){ $('tasCount').textContent=fa(tas);$('tasTotal').textContent=fa(total);$('goalLabel').textContent='هدف روزانه: '+fa(goal)+' صلوات';$('tasProgress').style.width=Math.min(100,tas/goal*100)+'%';}
+$('beadBtn').onclick=()=>{tas++;total++;store.set('tas',tas);store.set('total',total);renderTas();$('beadBtn').animate([{transform:'scale(1)'},{transform:'scale(.94) rotate(2deg)'},{transform:'scale(1)'}],180)};
+$('undoTas').onclick=()=>{if(tas>0){tas--;total=Math.max(0,total-1);store.set('tas',tas);store.set('total',total);renderTas()}};
+$('resetTas').onclick=()=>{if(confirm('شمارنده امروز بازنشانی شود؟')){tas=0;store.set('tas',tas);renderTas()}};
+$('goalBtn').onclick=()=>{let n=prompt('هدف روزانه چند صلوات باشد؟',goal);if(n!==null&&Number(n)>0){goal=Math.floor(Number(n));store.set('goal',goal);renderTas()}};
+const prayerMax={'صبح':2,'ظهر':4,'عصر':4,'مغرب':3,'عشا':4,'نماز مستحبی':2};
+function renderRakah(){let max=prayerMax[$('prayerSelect').value];$('rakahNumber').textContent=fa(rakah)+' / '+fa(max);$('rakahHint').textContent=rakah>=max?'شمارش این نماز تکمیل شد':'رکعت‌های ثبت‌شده';$('rakahDots').innerHTML='';for(let i=1;i<=max;i++){let d=document.createElement('div');d.className='rakah-dot'+(i<=rakah?' done':'');d.textContent=fa(i);$('rakahDots').append(d)}}
+$('prayerSelect').onchange=()=>{rakah=0;renderRakah()};$('nextRakah').onclick=()=>{if(rakah<prayerMax[$('prayerSelect').value])rakah++;renderRakah()};$('undoRakah').onclick=()=>{rakah=Math.max(0,rakah-1);renderRakah()};$('resetRakah').onclick=()=>{rakah=0;renderRakah()};
+function renderNotes(){$('notesList').innerHTML='';notes.forEach((n,i)=>{let d=document.createElement('div');d.className='note';let s=document.createElement('span');s.textContent=n.title+' — '+n.body;let b=document.createElement('button');b.textContent='حذف';b.className='soft-btn';b.onclick=()=>{notes.splice(i,1);store.set('notes',notes);renderNotes()};d.append(s,b);$('notesList').append(d)})}
+$('addNote').onclick=()=>{let title=$('noteTitle').value.trim(),body=$('noteBody').value.trim();if(!title&&!body){toast('ابتدا یادداشت را بنویسید');return}notes.unshift({title:title||'یادداشت',body,at:new Date().toISOString()});store.set('notes',notes);$('noteTitle').value='';$('noteBody').value='';renderNotes();toast('یادداشت ذخیره شد')};
+function renderThemes(){$('themeList').innerHTML='';Object.entries(themes).forEach(([k,v])=>{let b=document.createElement('button');b.className='theme-choice'+(k===theme?' active':'');b.dataset.theme=k;b.innerHTML='<strong>'+v[0]+'</strong><div style="height:8px;border-radius:8px;margin-top:10px;background:linear-gradient(90deg,'+v[1]+','+v[2]+')"></div>';b.onclick=()=>{applyTheme(k);renderThemes()};$('themeList').append(b)})}
+function showPage(id){document.querySelectorAll('.content-page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id||(b.dataset.page==='more'&&['events','notes','themes','settings'].includes(id))));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{if(b.dataset.page==='more')showPage('events');else showPage(b.dataset.page)});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showPage(b.dataset.go));
+$('quickTheme').onclick=()=>{let keys=Object.keys(themes),i=(keys.indexOf(theme)+1)%keys.length;applyTheme(keys[i]);renderThemes();toast('پوسته '+themes[keys[i]][0]+' فعال شد')};
+$('exportData').onclick=()=>{let data={tas,total,goal,notes,theme,exportedAt:new Date().toISOString()};let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='gahnoor-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('installBtn').onclick=()=>toast('از منوی مرورگر گزینه افزودن به صفحه اصلی را انتخاب کنید');
+$('aboutBtn').onclick=()=>alert('گاه‌نور | GAHNOOR\\nهر روز، فرصتی برای روشنایی\\nنسخه اولیه؛ امکانات در نسخه‌های بعدی تکمیل می‌شود.');
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+})();
+</script>
+</body></html>
